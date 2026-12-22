@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>朋友相交心理測驗</title>
+<meta name="claude:search" content="一份給國中國文課用的心理測驗，配合課文〈朋友相交〉。學生回答十五道情境題，得出自己是哪一種朋友：正直明鏡型、一諾千金型、博學百寶型或知心相伴型，並看到對應的課文金句、成長提醒與反思提問。畫面以長江孤帆與三月桃花為意象，適合平板與手機遊玩。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2a2e);--ink:light-dark(#14262a,#eef6f4);--soft:light-dark(#4c6266,#a9c4c1);--river:#0f5c63;--river2:light-dark(#e3f1ef,#123d42);--pink:#e8537a;--line:light-dark(#d5e4e2,#24555a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,.wk{font-family:"LXGW WenKai TC","Kaiti TC","DFKai-SB",serif;font-weight:700;line-height:1.15;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(16px,4vw)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#hero{background:var(--river);color:#fff}
+#hero svg{display:block;width:100%;height:auto;max-height:52vh}
+.hi{padding-block:24px 36px;text-align:center}
+.hi h1{font-size:clamp(34px,7vw,52px)}
+.hi p{margin:10px auto 22px;max-width:30em;color:#d8eeeb}
+.big{background:var(--pink);color:#fff;border:0;border-radius:999px;padding:14px 40px;font-size:20px;font-weight:700;min-height:52px;box-shadow:0 4px 0 #b23558}
+.big:active{transform:translateY(3px);box-shadow:0 1px 0 #b23558}
+.poem{font-family:"LXGW WenKai TC",serif;font-size:15px;color:#bfe0dc;margin-top:18px}
+</style>
+<section id="hero">
+<svg viewBox="0 0 800 360" role="img" aria-label="長江上一艘孤帆遠去，兩岸青山與桃花">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbd3dc"/><stop offset="1" stop-color="#fff2e6"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb3b0"/><stop offset="1" stop-color="#0f5c63"/></linearGradient>
+</defs>
+<rect width="800" height="360" fill="url(#sky)"/>
+<circle cx="610" cy="92" r="38" fill="#fff" opacity=".8"/>
+<path d="M0 205 C90 150 160 165 240 190 C320 150 400 140 470 188 C540 160 640 150 800 196 V240 H0Z" fill="#b7d8cf"/>
+<path d="M0 220 C70 185 150 175 210 214 C260 190 300 196 340 222 L0 240Z" fill="#7fb8a6"/>
+<path d="M800 214 C720 176 640 182 580 216 C540 198 500 204 470 226 L800 240Z" fill="#7fb8a6"/>
+<rect y="226" width="800" height="134" fill="url(#wat)"/>
+<path d="M0 226 H800" stroke="#e8f6f3" stroke-width="2" opacity=".6"/>
+<g stroke="#e8f6f3" stroke-linecap="round" opacity=".5" fill="none" stroke-width="2">
+<path d="M120 270 q20 -6 40 0"/><path d="M300 300 q25 -7 50 0"/><path d="M560 262 q18 -5 36 0"/><path d="M640 318 q30 -8 60 0"/><path d="M40 330 q24 -6 48 0"/>
+</g>
+<g transform="translate(430 196)">
+<path d="M0 30 L44 30 L38 38 L6 38Z" fill="#3a2a22"/>
+<path d="M22 0 V30" stroke="#3a2a22" stroke-width="2"/>
+<path d="M23 2 Q38 14 40 28 L23 28Z" fill="#fff"/>
+<path d="M23 2 Q34 16 34 28 L23 28Z" fill="#f2e6da"/>
+<ellipse cx="22" cy="42" rx="30" ry="3" fill="#0b4a50" opacity=".5"/>
+</g>
+<g>
+<path d="M0 360 V130 C30 120 60 140 70 170 C78 200 66 240 40 270 C20 300 10 330 0 360Z" fill="#3e2c26"/>
+<path d="M30 160 C80 140 130 150 160 136" stroke="#3e2c26" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M50 210 C100 200 120 210 150 196" stroke="#3e2c26" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g fill="#e8537a" id="blos"></g>
+<g transform="translate(690 150)">
+<rect x="0" y="40" width="70" height="90" fill="#8b3a2e"/>
+<path d="M-14 42 L35 14 L84 42Z" fill="#2f3b3a"/>
+<rect x="6" y="0" width="58" height="18" fill="#8b3a2e"/>
+<path d="M-4 18 L35 -6 L74 18Z" fill="#2f3b3a"/>
+<rect x="24" y="62" width="22" height="30" fill="#f3d27a"/>
+<text x="35" y="118" text-anchor="middle" font-size="12" fill="#fde9c4" font-family="LXGW WenKai TC,serif">黃鶴樓</text>
+</g>
+</svg>
+<div class="wrap hi">
+<h1>你是哪一種朋友？</h1>
+<p>〈朋友相交〉心理測驗：十五道情境題，沒有對錯，選最像你的那一個就好。</p>
+<button class="big" id="go">開始測驗</button>
+<div class="poem">孤帆遠影碧山盡，唯見長江天際流</div>
+</div>
+</section>
+
+<style>
+#quiz{background:var(--river2);min-height:70vh;padding-block:28px 48px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pink);border-radius:99px;transition:width .3s}
+.qn{display:flex;justify-content:space-between;color:var(--soft);font-size:15px;margin:10px 0 18px}
+#qt{font-size:clamp(24px,4.6vw,32px);margin-bottom:22px}
+#opts{display:grid;gap:12px}
+#opts button{text-align:left;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:16px;padding:16px 18px;min-height:56px;display:flex;gap:14px;align-items:flex-start;transition:border-color .15s,transform .15s}
+#opts button:hover{border-color:var(--river)}
+#opts button.on{border-color:var(--pink);transform:scale(.98)}
+#opts b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--river);color:#fff;display:grid;place-items:center;font-size:15px}
+.nav{display:flex;justify-content:space-between;margin-top:20px}
+.ghost{background:none;border:0;color:var(--soft);min-height:44px;padding:0 6px;text-decoration:underline}
+</style>
+<section id="quiz" hidden>
+<div class="wrap">
+<div class="bar"><i id="pb"></i></div>
+<div class="qn"><span id="qc"></span><span>朋友相交心理測驗</span></div>
+<h2 id="qt"></h2>
+<div id="opts"></div>
+<div class="nav"><button class="ghost" id="back">上一題</button><button class="ghost" id="restart1">重新開始</button></div>
+</div>
+</section>
+
+<style>
+#result{padding-block:0 48px}
+.rh{color:#fff;padding-block:34px 30px;text-align:center}
+.rh small{display:block;font-size:16px;opacity:.9}
+.rh h2{font-size:clamp(36px,8vw,52px);margin:8px 0}
+.rh .tag{display:inline-block;background:rgba(255,255,255,.2);border-radius:99px;padding:4px 16px;font-size:15px}
+.rh svg{width:96px;height:96px;display:block;margin:0 auto 6px}
+.rb{display:grid;gap:18px;margin-top:24px}
+.card{border:2px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h3{font-size:22px;margin-bottom:6px}
+.quote{background:var(--river2);border:0}
+.quote p{font-family:"LXGW WenKai TC",serif;font-size:21px;margin:4px 0}
+.quote small{color:var(--soft);font-size:15px}
+.card p{margin:0}
+.rows{display:grid;gap:10px;margin-top:8px}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr) 2em;gap:10px;align-items:center;font-size:15px}
+.row .t{height:14px;background:var(--line);border-radius:99px;overflow:hidden}
+.row .t i{display:block;height:100%;border-radius:99px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+.sec{background:var(--bg);color:var(--river);border:2px solid var(--river);border-radius:999px;padding:12px 28px;min-height:48px;font-weight:700}
+:root[data-theme=dark] .sec{color:#7fd0c8;border-color:#7fd0c8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sec{color:#7fd0c8;border-color:#7fd0c8}}
+</style>
+<section id="result" hidden>
+<div class="rh" id="rh"></div>
+<div class="wrap"><div class="rb" id="rb"></div>
+<div class="acts"><button class="big" id="again">再測一次</button><button class="sec" id="showall">看看四種朋友</button></div>
+</div>
+</section>
+
+<style>
+#all{background:var(--river2);padding-block:32px 40px}
+#all h2{font-size:clamp(28px,5vw,40px);margin-bottom:6px}
+#all .lead{color:var(--soft);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.ty{background:var(--bg);border-radius:18px;padding:18px;border-top:8px solid}
+.ty h3{font-size:22px}
+.ty .k{font-size:15px;color:var(--soft);margin:2px 0 8px}
+.ty p{margin:0;font-size:16px}
+.end{margin-top:24px;text-align:center}
+.end p{font-family:"LXGW WenKai TC",serif;font-size:clamp(20px,4vw,26px);margin:0}
+.end small{color:var(--soft);font-size:15px}
+</style>
+<section id="all" hidden>
+<div class="wrap">
+<h2>四種朋友，都是好朋友</h2>
+<p class="lead">課文說「友直、友諒、友多聞」，再加上能「憂戚與共，莫逆於心」的知己。每一型都有可貴之處，也各有可以練習的地方。</p>
+<div class="grid" id="types"></div>
+<div class="end"><p>朋友相交，貴在誠信。</p><small>不管你是哪一型，「誠信」都是交朋友的根本。</small></div>
+</div>
+</section>
+
+<script>
+{
+const T={
+ zhi:{n:"正直明鏡型",c:"#2f7fb8",k:"友直",tag:"敢說真話的好朋友",
+  d:"你像一面清亮的鏡子，朋友做得不對、走錯方向時，你願意老實說出來。和你在一起的人，常常因為你的一句真話而變得更好。",
+  q:"友直、友諒、友多聞",qs:"課文引用《論語》，「友直」就是正直、敢直言的朋友。",
+  g:"真話也需要溫度。說之前先想想對方的心情，先肯定、再建議，忠言就不一定逆耳。",
+  r:"你曾經因為朋友的一句真話而改變嗎？當時心裡是什麼感覺？",
+  ic:'<circle cx="48" cy="44" r="28" fill="none" stroke="#fff" stroke-width="6"/><path d="M38 36 q10 -10 20 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="44" y="72" width="8" height="18" rx="3" fill="#fff"/>'},
+ liang:{n:"一諾千金型",c:"#c0563a",k:"友諒",tag:"說到做到的好朋友",
+  d:"答應的事，你一定做到；朋友的秘密，你守得牢牢的。大家都覺得你最可靠，有事第一個想找你。",
+  q:"朋友相交，貴在誠信。",qs:"課文的核心句。「友諒」的「諒」，意思就是誠信、信實。",
+  g:"答應之前先想一想：真的做得到嗎？不輕易許諾，才能每一次都守住承諾。",
+  r:"有沒有一次，朋友沒有守約讓你失望？如果換成你，會怎麼補救？",
+  ic:'<path d="M20 52 l16 -16 l14 10 l12 -10 l16 16 l-28 26z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/><path d="M36 36 l14 14" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'},
+ duo:{n:"博學百寶型",c:"#7a5bb0",k:"友多聞",tag:"見多識廣的好朋友",
+  d:"你知道好多有趣的知識和方法，朋友遇到問題，你總能拿出點子或資料。跟你聊天，常常能學到新東西。",
+  q:"友直、友諒、友多聞，則更傾心以交，願能潛移默化。",qs:"作者喜歡和這樣的朋友深交，在不知不覺中互相影響、一起進步。",
+  g:"分享知識時，也別忘了聽聽別人的想法。願意請教別人，才能讓自己的百寶箱越來越滿。",
+  r:"你從哪位朋友身上學到過什麼？你又曾經教會朋友什麼？",
+  ic:'<path d="M16 30 q16 -8 32 2 q16 -10 32 -2 v44 q-16 -8 -32 2 q-16 -10 -32 -2z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/><path d="M48 32 v44" stroke="#fff" stroke-width="5"/>'},
+ zhixin:{n:"知心相伴型",c:"#d0436c",k:"知己",tag:"最懂你的好朋友",
+  d:"你很能感受朋友的心情，開心時陪他笑，難過時陪在身邊。像李白目送孤帆一樣，你對朋友的情誼又深又長。",
+  q:"相交滿天下，知心有幾人？",qs:"能「憂戚與共，莫逆於心」的朋友就是知己。課文說：得一知己，此生可以無憾。",
+  g:"照顧朋友，也要照顧好自己。如果朋友遇到危險或很大的困難，要陪他一起告訴信任的大人。",
+  r:"李白在黃鶴樓送別孟浩然。如果你的好朋友要遠行，你會對他說什麼？",
+  ic:'<path d="M48 80 C10 56 14 24 34 22 C42 21 46 26 48 32 C50 26 54 21 62 22 C82 24 86 56 48 80Z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>'}
+};
+const ORDER=["zhi","liang","duo","zhixin"];
+const Q=[
+ {t:"好朋友這次段考考差了，心情很低落。你會……",o:{zhi:"陪他檢討考卷，老實告訴他哪裡太粗心",liang:"跟他約好下次考前一起複習，而且真的每天做到",duo:"分享你知道的讀書方法和好用的筆記技巧",zhixin:"先什麼都不說，陪在他身邊，讓他知道你在"}},
+ {t:"朋友想抄你的作業，你會……",o:{zhi:"直接說：「這樣不對，我教你寫。」",liang:"你答應過要誠實完成作業，所以守住原則，不借",duo:"找出例題或教學影片，帶他一步一步弄懂",zhixin:"先問問他最近是不是遇到什麼事，才來不及寫"}},
+ {t:"你和好朋友在一起時，最常聊什麼？",o:{zhi:"彼此最近哪裡做得好、哪裡可以改進",liang:"說好要一起完成的計畫，還有下次的約定",duo:"新知、冷知識、最近看到的有趣書或影片",zhixin:"心事和煩惱，只有你們兩個知道的話"}},
+ {t:"朋友把一個秘密告訴你。你會……",o:{zhi:"如果這件事可能有危險，會勸他告訴大人",liang:"守口如瓶，答應不說就絕對不說",duo:"幫他查資料、想辦法解決問題",zhixin:"認真聽完，感受他的心情，讓他不孤單"}},
+ {t:"好朋友下學期要轉學了。你會……",o:{zhi:"鼓勵他勇敢面對新環境，也提醒他改掉小缺點",liang:"跟他約好每個月視訊一次，而且真的做到",duo:"幫他查新學校附近好吃好玩的地方",zhixin:"寫一張卡片寫滿回憶，像目送孤帆一樣捨不得"}},
+ {t:"分組報告時，有組員一直偷懶。你會……",o:{zhi:"當面、但有禮貌地提醒他",liang:"自己負責的部分一定準時交，不讓大家失望",duo:"整理資料和做法，讓大家更容易上手",zhixin:"私下關心他，是不是最近有什麼狀況"}},
+ {t:"同學最常這樣形容你：",o:{zhi:"「你好敢說喔！」",liang:"「交給你，我最放心。」",duo:"「你怎麼什麼都知道？」",zhixin:"「你最懂我了。」"}},
+ {t:"你最想聽到朋友對你說哪一句話？",o:{zhi:"「謝謝你那時候跟我說實話。」",liang:"「我就知道你一定會來。」",duo:"「多虧你，我學到好多。」",zhixin:"「有你在，我就不怕了。」"}},
+ {t:"好朋友的生日快到了，你會準備……",o:{zhi:"一張真心話卡片，寫下你欣賞他的地方和一個真誠的建議",liang:"早就說好要一起慶祝，把時間空下來準時赴約",duo:"一本你讀過、覺得他一定會喜歡的好書",zhixin:"他很久以前提過、只有你記得的小東西"}},
+ {t:"朋友被同學誤會，有人在背後說他閒話。你會……",o:{zhi:"站出來說明事實，不讓謠言繼續傳下去",liang:"相信朋友，不跟著傳話，也不在背後說人",duo:"幫他把事情經過整理清楚，想出澄清的好方法",zhixin:"第一時間去陪他，聽他說心裡的委屈"}},
+ {t:"好久不見的國小同學突然來找你。你會……",o:{zhi:"坦白聊聊彼此的近況，有不認同的地方也會說",liang:"先看看他是不是真誠守信，再決定交情要多深",duo:"好奇他這幾年遇到了哪些新鮮事",zhixin:"開心得不得了，迫不及待想敘舊"}},
+ {t:"朋友請你幫一個你其實做不到的忙。你會……",o:{zhi:"坦白說出你的擔心：這件事這樣做真的好嗎？",liang:"不隨便答應，因為答應了就一定要做到",duo:"介紹更適合的人或方法給他",zhixin:"雖然幫不上，還是陪著他一起想辦法"}},
+ {t:"下課十分鐘，你最常……",o:{zhi:"和同學討論事情，說出自己的想法",liang:"去完成答應別人的事，例如陪同學去辦公室",duo:"看書、查資料，或分享自己的新發現",zhixin:"跟好朋友聊天談心"}},
+ {t:"如果用一樣東西來形容友誼，你會選……",o:{zhi:"一面鏡子：照出彼此真實的樣子",liang:"一座橋：穩穩的，永遠靠得住",duo:"一扇窗：讓彼此看見更大的世界",zhixin:"一把傘：下雨時有人陪你一起撐"}},
+ {t:"讀到「孤帆遠影碧山盡，唯見長江天際流」，你最有感覺的是……",o:{zhi:"朋友要遠行，更要真心祝福他走對方向、一路順利",liang:"友情就像長江水，說好的情誼永遠不變",duo:"好想知道揚州是什麼樣的地方，孟浩然去做什麼",zhixin:"李白一直望著孤帆，那份捨不得好動人"}}
+];
+const $=i=>document.getElementById(i);
+let S={v:"start",i:0,a:[],ord:[]};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const save=()=>{};
+function show(v){S.v=v;$("hero").hidden=v!=="start";$("quiz").hidden=v!=="quiz";$("result").hidden=v!=="result";$("all").hidden=v!=="result";window.scrollTo(0,0)}
+function start(){S={v:"quiz",i:0,a:[],ord:Q.map(()=>shuffle(ORDER))};renderQ();show("quiz")}
+function renderQ(){
+ const q=Q[S.i];$("pb").style.width=(S.i/Q.length*100)+"%";
+ $("qc").textContent=`第 ${S.i+1} 題／共 ${Q.length} 題`;$("qt").textContent=q.t;
+ $("opts").innerHTML=S.ord[S.i].map((k,n)=>`<button data-k="${k}" class="${S.a[S.i]===k?'on':''}"><b>${"ABCD"[n]}</b><span>${q.o[k]}</span></button>`).join("");
+ $("back").style.visibility=S.i?"visible":"hidden";
+}
+function pick(k){S.a[S.i]=k;[...$("opts").children].forEach(b=>b.classList.toggle("on",b.dataset.k===k));
+ setTimeout(()=>{if(S.i<Q.length-1){S.i++;renderQ()}else{renderR();show("result")}},260)}
+function score(){const s={};ORDER.forEach(k=>s[k]=0);S.a.forEach(k=>s[k]++);return s}
+function renderR(){
+ const s=score(),rank=ORDER.slice().sort((a,b)=>s[b]-s[a]||S.a.lastIndexOf(b)-S.a.lastIndexOf(a));
+ const t=T[rank[0]],sec=T[rank[1]];
+ $("rh").style.background=t.c;
+ $("rh").innerHTML=`<svg viewBox="0 0 96 96" aria-hidden="true">${t.ic}</svg><small>你是</small><h2>${t.n}</h2><span class="tag">${t.k}・${t.tag}</span>`;
+ const bars=rank.map(k=>`<div class="row"><span>${T[k].n}</span><span class="t"><i style="width:${s[k]/Q.length*100}%;background:${T[k].c}"></i></span><span>${s[k]}</span></div>`).join("");
+ $("rb").innerHTML=`<div class="card"><p>${t.d}</p></div>
+ <div class="card quote"><p>${t.q}</p><small>${t.qs}</small></div>
+ <div class="card"><h3>成長小提醒</h3><p>${t.g}</p></div>
+ <div class="card"><h3>想一想</h3><p>${t.r}</p></div>
+ <div class="card"><h3>你的朋友成分</h3>${s[rank[1]]?`<p>你也有不少「${sec.n}」的特質喔！</p>`:""}<div class="rows">${bars}</div></div>`;
+}
+$("types").innerHTML=ORDER.map(k=>`<div class="ty" style="border-color:${T[k].c}"><h3>${T[k].n}</h3><div class="k">${T[k].k}・${T[k].tag}</div><p>${T[k].d}</p></div>`).join("");
+$("blos").innerHTML=[[160,136,7],[150,128,5],[140,142,6],[120,146,5],[100,150,7],[150,196,6],[130,204,5],[110,206,6],[80,160,5],[70,145,6],[170,130,4],[95,140,4]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join("");
+$("go").onclick=start;$("again").onclick=start;$("restart1").onclick=start;
+$("back").onclick=()=>{if(S.i){S.i--;renderQ()}};
+$("opts").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.k)};
+$("showall").onclick=()=>$("all").scrollIntoView({behavior:"smooth"});
+const h=window.claude?.hot;h?.snapshot(()=>S);
+const boot=d=>{if(d&&d.v&&d.v!=="start"&&d.ord&&d.ord.length===Q.length){S=d;if(S.v==="quiz")renderQ();else renderR();show(S.v)}};
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
